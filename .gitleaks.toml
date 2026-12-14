@@ -1,0 +1,14 @@
+title = "Org gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Global allowlist"
+paths = [
+  '''(^|/)(test|tests|fixtures)/.*''',
+  '''.*\.lock$''',
+]
+regexes = [
+  '''EXAMPLE_[A-Z0-9_]+''',
+]
